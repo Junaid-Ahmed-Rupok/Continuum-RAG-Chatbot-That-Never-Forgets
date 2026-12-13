@@ -14,7 +14,7 @@ markdown
 [![Gradio](https://img.shields.io/badge/Gradio-UI-FF69B4?style=for-the-badge&logo=gradio&logoColor=white)](https://gradio.app/)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-T4%20GPU-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-9%2F10-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)]()
+![Tests](https://img.shields.io/badge/Tests-9%2F10-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 <br/>
 
